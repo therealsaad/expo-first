@@ -8,6 +8,16 @@ import { Platform } from 'react-native';
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
 
+/** Trust branding: primary (blue/green), accent (gold) */
+export const TrustColors = {
+  primary: '#0d9488',
+  primaryLight: '#ccfbf1',
+  accent: '#ca8a04',
+  accentLight: '#fef9c3',
+  cardBgLight: '#f0fdfa',
+  cardBgDark: '#134e4a',
+};
+
 export const Colors = {
   light: {
     text: '#11181C',
